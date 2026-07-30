@@ -1,0 +1,25 @@
+# User Taste Profile
+
+- Prefers Apple/Linear/Stripe/Vercel-level premium design: extremely clean, spacious, smooth, with excellent typography and large white space. Confidence: 0.9
+- Avoids cheap template look, Bootstrap appearance, bright gradients, cartoon UI, boxy layouts, and old-fashioned cards. Confidence: 0.9
+- Uses colors sparingly — prefers Black/White primary, Deep Indigo accent, Emerald success, Rose error, Amber warning. Confidence: 0.9
+- Wants soft shadows, premium feel, and pixel-perfect responsive design across desktop/tablet/mobile. Confidence: 0.8
+- Prefers Inter font family with proper typographic scale, large hero headings, comfortable spacing, and readable body text. Confidence: 0.9
+- Wants Framer Motion for subtle, premium animations — no unnecessary animations. Favors fade, scale, slide, stagger, scroll-reveal, image zoom, button ripple, card elevation, and page transitions. Confidence: 0.9
+- Page transitions and animations must never block navigation — `AnimatePresence mode="wait"` or exit animations that prevent new pages from mounting are unacceptable. Animations must be decorative, not functional blockers. Confidence: 0.9
+- Expects micro-interactions everywhere: hover animations on buttons, cards, images; animated search; floating cart; smooth scrolling. Confidence: 0.8
+- Prefers React + Vite + TypeScript + TailwindCSS + Shadcn UI + Framer Motion + **TanStack Router** (over React Router) + Lucide Icons + React Hook Form + TanStack Query. Confidence: 1.0
+- Wants Appwrite-ready architecture with clean service interfaces (backend integration later via mock data). Confidence: 0.8
+- Prefers Zustand for client-side state management (UI state, cart, wishlist, compare). Confidence: 0.8
+- Writes strict TypeScript with reusable, component-driven architecture and no duplicated code. Confidence: 0.9
+- Organizes code professionally with feature-based folders (src/features/, src/pages/, src/services/, etc.). Confidence: 0.9
+- Uses custom hooks for business logic and proper naming conventions. Confidence: 0.8
+- Implements route-based code splitting, lazy loading, and memoization for performance. Confidence: 0.8
+- Mobile-first responsive design with bottom navigation, swipe gestures, and touch-friendly interactions. Confidence: 0.8
+- Wants intuitive UX: one-click actions, keyboard accessible, ARIA support, focus states. Confidence: 0.8
+- Comprehensive state handling: loading, empty, error, and success states for every component/page. Confidence: 0.8
+- Expects sticky navbar, sticky category navigation, sticky add-to-cart on mobile. Confidence: 0.7
+- Prefers realistic, non-Lorem-ipsum mock data with believable ecommerce content (product names, descriptions, brands, reviews). Confidence: 0.9
+- Wants premium features: dark mode, wishlist, compare products, recently viewed, countdown deals, quick view/buy, gift options. Confidence: 0.8
+- Uses pnpm as the package manager (not npm or yarn). Confidence: 1.0
+- Uses Prettier for code formatting with a `pnpm pretty` script that runs `prettier --write .` to format all files. Confidence: 0.9

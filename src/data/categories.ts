@@ -1,0 +1,66 @@
+import type { Category } from '@/types/product';
+
+export const categories: (Category & { subcategories?: string[] })[] = [
+  {
+    id: 'cat-1',
+    name: 'Electronics',
+    slug: 'electronics',
+    description: 'Cutting-edge gadgets and devices for the modern lifestyle.',
+    image: 'https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800&q=80',
+    productCount: 42,
+    featured: true,
+    subcategories: ['Headphones', 'Smart Watches', 'Speakers', 'Chargers'],
+  },
+  {
+    id: 'cat-2',
+    name: 'Fashion',
+    slug: 'fashion',
+    description: 'Premium apparel and accessories for every occasion.',
+    image: 'https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80',
+    productCount: 68,
+    featured: true,
+    subcategories: ['T-Shirts', 'Jackets', 'Shoes', 'Accessories'],
+  },
+  {
+    id: 'cat-3',
+    name: 'Home & Living',
+    slug: 'home-living',
+    description: 'Elevate your space with thoughtfully designed essentials.',
+    image: 'https://images.unsplash.com/photo-1618220179428-22790b461013?w=800&q=80',
+    productCount: 35,
+    featured: true,
+    subcategories: ['Decor', 'Furniture', 'Lighting', 'Kitchen'],
+  },
+  {
+    id: 'cat-4',
+    name: 'Beauty',
+    slug: 'beauty',
+    description: 'Curated skincare and beauty essentials for your routine.',
+    image: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80',
+    productCount: 28,
+    featured: true,
+    subcategories: ['Skincare', 'Makeup', 'Fragrance', 'Hair Care'],
+  },
+  {
+    id: 'cat-5',
+    name: 'Accessories',
+    slug: 'accessories',
+    description: 'The perfect finishing touches for any outfit.',
+    image: 'https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=800&q=80',
+    productCount: 45,
+    featured: false,
+    subcategories: ['Bags', 'Watches', 'Jewelry', 'Sunglasses'],
+  },
+  {
+    id: 'cat-6',
+    name: 'Sportswear',
+    slug: 'sportswear',
+    description: 'Performance gear that moves with you.',
+    image: 'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=80',
+    productCount: 22,
+    featured: false,
+    subcategories: ['Activewear', 'Shoes', 'Accessories', 'Equipment'],
+  },
+];
+
+export const categoryList: Category[] = categories;

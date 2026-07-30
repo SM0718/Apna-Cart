@@ -1,0 +1,68 @@
+import type { Brand } from '@/types/product';
+
+export const brands: Brand[] = [
+  {
+    id: 'br-1',
+    name: 'Aether',
+    slug: 'aether',
+    logo: 'https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?w=200&q=80',
+    description: 'Pioneering audio and accessories with a minimalist philosophy.',
+    productCount: 3,
+  },
+  {
+    id: 'br-2',
+    name: 'Nova',
+    slug: 'nova',
+    logo: 'https://images.unsplash.com/photo-1599305090598-fe179d501227?w=200&q=80',
+    description: 'Redefining wearable technology through elegant design.',
+    productCount: 2,
+  },
+  {
+    id: 'br-3',
+    name: 'Helix',
+    slug: 'helix',
+    logo: 'https://images.unsplash.com/photo-1599305090598-fe179d501227?w=200&q=80',
+    description: 'Premium bags, coats, and accessories for the modern lifestyle.',
+    productCount: 3,
+  },
+  {
+    id: 'br-4',
+    name: 'Vertex',
+    slug: 'vertex',
+    logo: 'https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?w=200&q=80',
+    description: 'Performance footwear and apparel engineered for excellence.',
+    productCount: 3,
+  },
+  {
+    id: 'br-5',
+    name: 'Luma',
+    slug: 'luma',
+    logo: 'https://images.unsplash.com/photo-1599305090598-fe179d501227?w=200&q=80',
+    description: 'Illuminating spaces with thoughtfully designed audio and smart home devices.',
+    productCount: 2,
+  },
+  {
+    id: 'br-6',
+    name: 'Drift',
+    slug: 'drift',
+    logo: 'https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?w=200&q=80',
+    description: 'Timeless home goods and accessories with a natural aesthetic.',
+    productCount: 3,
+  },
+  {
+    id: 'br-7',
+    name: 'Pulse',
+    slug: 'pulse',
+    logo: 'https://images.unsplash.com/photo-1599305090598-fe179d501227?w=200&q=80',
+    description: 'Fitness gear and health technology for an active lifestyle.',
+    productCount: 3,
+  },
+  {
+    id: 'br-8',
+    name: 'Cove',
+    slug: 'cove',
+    logo: 'https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?w=200&q=80',
+    description: 'Clean, effective skincare formulated with natural ingredients.',
+    productCount: 3,
+  },
+];

@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": ["powershell", "Shell(dir:*)"],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}
